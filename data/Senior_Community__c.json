@@ -1,0 +1,30 @@
+{
+  "records": [
+    {
+      "attributes": {
+        "type": "Senior_Community__c",
+        "referenceId": "Senior_Community__cRef1"
+      },
+      "Name": "Potomac Ridge Senior Living",
+      "Region__c": "Mid-Atlantic",
+      "Care_Levels_Offered__c": "Independent Living; Assisted Living; Memory Care",
+      "Total_Licensed_Units__c": 120,
+      "Occupied_Units__c": 112,
+      "Occupancy_Rate_Percent__c": 93.33,
+      "Active_Community__c": true
+    },
+    {
+      "attributes": {
+        "type": "Senior_Community__c",
+        "referenceId": "Senior_Community__cRef2"
+      },
+      "Name": "Shenandoah Gardens Assisted Living",
+      "Region__c": "Mid-Atlantic",
+      "Care_Levels_Offered__c": "Assisted Living; Memory Care",
+      "Total_Licensed_Units__c": 85,
+      "Occupied_Units__c": 74,
+      "Occupancy_Rate_Percent__c": 87.06,
+      "Active_Community__c": true
+    }
+  ]
+}

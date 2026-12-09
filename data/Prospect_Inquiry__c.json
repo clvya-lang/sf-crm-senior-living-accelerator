@@ -1,0 +1,38 @@
+{
+  "records": [
+    {
+      "attributes": {
+        "type": "Prospect_Inquiry__c",
+        "referenceId": "Prospect_Inquiry__cRef1"
+      },
+      "Name": "Evelyn R. Vance - Assisted Living",
+      "Senior_Community__c": "@Senior_Community__cRef1",
+      "Community_Unit__c": "@Community_Unit__cRef1",
+      "Referral_Source__c": "@Referral_Source__cRef1",
+      "Primary_Sponsor_Name__c": "David Vance (Son / POA)",
+      "Care_Level_Needed__c": "Assisted Living",
+      "Pipeline_Stage__c": "Clinical Assessment Pending",
+      "Waitlist_Priority__c": "Priority 1 - Immediate",
+      "Nurture_Track__c": "Memory Support Nurture Track",
+      "Target_Move_In_Date__c": "2027-01-15",
+      "Cross_Community_Shared__c": true
+    },
+    {
+      "attributes": {
+        "type": "Prospect_Inquiry__c",
+        "referenceId": "Prospect_Inquiry__cRef2"
+      },
+      "Name": "Arthur M. Sterling - Memory Care",
+      "Senior_Community__c": "@Senior_Community__cRef1",
+      "Community_Unit__c": "@Community_Unit__cRef2",
+      "Referral_Source__c": "@Referral_Source__cRef2",
+      "Primary_Sponsor_Name__c": "Claire Sterling (Daughter)",
+      "Care_Level_Needed__c": "Memory Care",
+      "Pipeline_Stage__c": "Waitlist",
+      "Waitlist_Priority__c": "Priority 2 - 30-90 Days",
+      "Nurture_Track__c": "Family Decision Guide",
+      "Target_Move_In_Date__c": "2027-02-01",
+      "Cross_Community_Shared__c": true
+    }
+  ]
+}

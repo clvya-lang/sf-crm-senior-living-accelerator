@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PermissionSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label>Senior Living CRM - Corporate Admin</label>
+    <hasActivationRequired>false</hasActivationRequired>
+    <objectPermissions><allowCreate>true</allowCreate><allowDelete>true</allowDelete><allowEdit>true</allowEdit><allowRead>true</allowRead><modifyAllRecords>true</modifyAllRecords><object>Senior_Community__c</object><viewAllRecords>true</viewAllRecords></objectPermissions>
+    <fieldPermissions><editable>true</editable><field>Senior_Community__c.Region__c</field><readable>true</readable></fieldPermissions>
+    <fieldPermissions><editable>true</editable><field>Senior_Community__c.Care_Levels_Offered__c</field><readable>true</readable></fieldPermissions>
+    <fieldPermissions><editable>true</editable><field>Senior_Community__c.Total_Licensed_Units__c</field><readable>true</readable></fieldPermissions>
+    <fieldPermissions><editable>true</editable><field>Senior_Community__c.Occupied_Units__c</field><readable>true</readable></fieldPermissions>
+    <fieldPermissions><editable>true</editable><field>Senior_Community__c.Occupancy_Rate_Percent__c</field><readable>true</readable></fieldPermissions>
+    <fieldPermissions><editable>true</editable><field>Senior_Community__c.Active_Community__c</field><readable>true</readable></fieldPermissions>
+    <objectPermissions><allowCreate>true</allowCreate><allowDelete>true</allowDelete><allowEdit>true</allowEdit><allowRead>true</allowRead><modifyAllRecords>true</modifyAllRecords><object>Community_Unit__c</object><viewAllRecords>true</viewAllRecords></objectPermissions>
+    <fieldPermissions><editable>true</editable><field>Community_Unit__c.Senior_Community__c</field><readable>true</readable></fieldPermissions>
+    <fieldPermissions><editable>true</editable><field>Community_Unit__c.Care_Level__c</field><readable>true</readable></fieldPermissions>
+    <fieldPermissions><editable>true</editable><field>Community_Unit__c.Unit_Status__c</field><readable>true</readable></fieldPermissions>
+    <fieldPermissions><editable>true</editable><field>Community_Unit__c.Base_Monthly_Rate__c</field><readable>true</readable></fieldPermissions>
+    <fieldPermissions><editable>true</editable><field>Community_Unit__c.Community_Fee__c</field><readable>true</readable></fieldPermissions>
+    <objectPermissions><allowCreate>true</allowCreate><allowDelete>true</allowDelete><allowEdit>true</allowEdit><allowRead>true</allowRead><modifyAllRecords>true</modifyAllRecords><object>Referral_Source__c</object><viewAllRecords>true</viewAllRecords></objectPermissions>
+    <fieldPermissions><editable>true</editable><field>Referral_Source__c.Source_Type__c</field><readable>true</readable></fieldPermissions>
+    <fieldPermissions><editable>true</editable><field>Referral_Source__c.Shared_Across_Communities__c</field><readable>true</readable></fieldPermissions>
+    <fieldPermissions><editable>true</editable><field>Referral_Source__c.Active_Source__c</field><readable>true</readable></fieldPermissions>
+    <objectPermissions><allowCreate>true</allowCreate><allowDelete>true</allowDelete><allowEdit>true</allowEdit><allowRead>true</allowRead><modifyAllRecords>true</modifyAllRecords><object>Prospect_Inquiry__c</object><viewAllRecords>true</viewAllRecords></objectPermissions>
+    <fieldPermissions><editable>true</editable><field>Prospect_Inquiry__c.Senior_Community__c</field><readable>true</readable></fieldPermissions>
+    <fieldPermissions><editable>true</editable><field>Prospect_Inquiry__c.Community_Unit__c</field><readable>true</readable></fieldPermissions>
+    <fieldPermissions><editable>true</editable><field>Prospect_Inquiry__c.Referral_Source__c</field><readable>true</readable></fieldPermissions>
+    <fieldPermissions><editable>true</editable><field>Prospect_Inquiry__c.Primary_Sponsor_Name__c</field><readable>true</readable></fieldPermissions>
+    <fieldPermissions><editable>true</editable><field>Prospect_Inquiry__c.Care_Level_Needed__c</field><readable>true</readable></fieldPermissions>
+    <fieldPermissions><editable>true</editable><field>Prospect_Inquiry__c.Pipeline_Stage__c</field><readable>true</readable></fieldPermissions>
+    <fieldPermissions><editable>true</editable><field>Prospect_Inquiry__c.Waitlist_Priority__c</field><readable>true</readable></fieldPermissions>
+    <fieldPermissions><editable>true</editable><field>Prospect_Inquiry__c.Nurture_Track__c</field><readable>true</readable></fieldPermissions>
+    <fieldPermissions><editable>true</editable><field>Prospect_Inquiry__c.Target_Move_In_Date__c</field><readable>true</readable></fieldPermissions>
+    <fieldPermissions><editable>true</editable><field>Prospect_Inquiry__c.Cross_Community_Shared__c</field><readable>true</readable></fieldPermissions>
+    <objectPermissions><allowCreate>true</allowCreate><allowDelete>true</allowDelete><allowEdit>true</allowEdit><allowRead>true</allowRead><modifyAllRecords>true</modifyAllRecords><object>Resident_Assessment__c</object><viewAllRecords>true</viewAllRecords></objectPermissions>
+    <fieldPermissions><editable>true</editable><field>Resident_Assessment__c.Prospect_Inquiry__c</field><readable>true</readable></fieldPermissions>
+    <fieldPermissions><editable>true</editable><field>Resident_Assessment__c.Assessment_Type__c</field><readable>true</readable></fieldPermissions>
+    <fieldPermissions><editable>true</editable><field>Resident_Assessment__c.Assessment_Status__c</field><readable>true</readable></fieldPermissions>
+    <fieldPermissions><editable>true</editable><field>Resident_Assessment__c.EMR_System__c</field><readable>true</readable></fieldPermissions>
+    <fieldPermissions><editable>true</editable><field>Resident_Assessment__c.EMR_Sync_Status__c</field><readable>true</readable></fieldPermissions>
+    <fieldPermissions><editable>true</editable><field>Resident_Assessment__c.External_EMR_ID__c</field><readable>true</readable></fieldPermissions>
+    <objectPermissions><allowCreate>true</allowCreate><allowDelete>true</allowDelete><allowEdit>true</allowEdit><allowRead>true</allowRead><modifyAllRecords>true</modifyAllRecords><object>Community_Event__c</object><viewAllRecords>true</viewAllRecords></objectPermissions>
+    <fieldPermissions><editable>true</editable><field>Community_Event__c.Senior_Community__c</field><readable>true</readable></fieldPermissions>
+    <fieldPermissions><editable>true</editable><field>Community_Event__c.Event_Type__c</field><readable>true</readable></fieldPermissions>
+    <fieldPermissions><editable>true</editable><field>Community_Event__c.Event_Date__c</field><readable>true</readable></fieldPermissions>
+    <fieldPermissions><editable>true</editable><field>Community_Event__c.Total_RSVPs__c</field><readable>true</readable></fieldPermissions>
+    <fieldPermissions><editable>true</editable><field>Community_Event__c.Tours_Generated__c</field><readable>true</readable></fieldPermissions>
+</PermissionSet>

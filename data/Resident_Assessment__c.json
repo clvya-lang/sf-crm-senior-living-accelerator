@@ -1,0 +1,30 @@
+{
+  "records": [
+    {
+      "attributes": {
+        "type": "Resident_Assessment__c",
+        "referenceId": "Resident_Assessment__cRef1"
+      },
+      "Name": "ASSESS-001 Vance Nurse Eval",
+      "Prospect_Inquiry__c": "@Prospect_Inquiry__cRef1",
+      "Assessment_Type__c": "Pre-Admission Nurse Assessment",
+      "Assessment_Status__c": "Scheduled",
+      "EMR_System__c": "PointClickCare",
+      "EMR_Sync_Status__c": "Synced",
+      "External_EMR_ID__c": "PCC-2026-88412"
+    },
+    {
+      "attributes": {
+        "type": "Resident_Assessment__c",
+        "referenceId": "Resident_Assessment__cRef2"
+      },
+      "Name": "ASSESS-002 Vance Physician Form 182",
+      "Prospect_Inquiry__c": "@Prospect_Inquiry__cRef1",
+      "Assessment_Type__c": "Physician Form 182",
+      "Assessment_Status__c": "Pending Physician Signature",
+      "EMR_System__c": "PointClickCare",
+      "EMR_Sync_Status__c": "Not Synced",
+      "External_EMR_ID__c": "PCC-2026-88413"
+    }
+  ]
+}

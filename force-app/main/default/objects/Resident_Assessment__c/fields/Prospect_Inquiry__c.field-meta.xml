@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Prospect_Inquiry__c</fullName>
+    <label>Prospect Inquiry</label>
+    <type>Lookup</type>
+    <referenceTo>Prospect_Inquiry__c</referenceTo>
+    <relationshipName>Resident_Assessments</relationshipName>
+    <relationshipLabel>Resident Assessments</relationshipLabel>
+</CustomField>

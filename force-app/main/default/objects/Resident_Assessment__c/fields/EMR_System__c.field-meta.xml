@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>EMR_System__c</fullName>
+    <label>EMR System</label>
+    <type>Picklist</type>
+    <valueSet><restricted>true</restricted><valueSetDefinition><sorted>false</sorted>
+        <value><fullName>PointClickCare</fullName><default>true</default><label>PointClickCare</label></value>
+        <value><fullName>MatrixCare</fullName><default>false</default><label>MatrixCare</label></value>
+        <value><fullName>Netsmart myUnity</fullName><default>false</default><label>Netsmart myUnity</label></value>
+    </valueSetDefinition></valueSet>
+</CustomField>

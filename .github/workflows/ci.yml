@@ -1,0 +1,8 @@
+name: Validate SFDX
+on: [push, pull_request]
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: test -f sfdx-project.json && test -f data/sample-data-plan.json && test -f force-app/main/default/classes/ProspectInquiryTriggerTest.cls

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Source_Type__c</fullName>
+    <label>Source Type</label>
+    <type>Picklist</type>
+    <valueSet><restricted>true</restricted><valueSetDefinition><sorted>false</sorted>
+        <value><fullName>Paid Referral - A Place for Mom</fullName><default>true</default><label>Paid Referral - A Place for Mom</label></value>
+        <value><fullName>Paid Referral - Caring.com</fullName><default>false</default><label>Paid Referral - Caring.com</label></value>
+        <value><fullName>eReferral - CarePort</fullName><default>false</default><label>eReferral - CarePort</label></value>
+        <value><fullName>eReferral - NaviHealth</fullName><default>false</default><label>eReferral - NaviHealth</label></value>
+        <value><fullName>Hospital / Rehab Discharge</fullName><default>false</default><label>Hospital / Rehab Discharge</label></value>
+        <value><fullName>Physician / Care Manager</fullName><default>false</default><label>Physician / Care Manager</label></value>
+        <value><fullName>Family / Word of Mouth</fullName><default>false</default><label>Family / Word of Mouth</label></value>
+    </valueSetDefinition></valueSet>
+</CustomField>

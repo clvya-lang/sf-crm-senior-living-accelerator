@@ -1,0 +1,28 @@
+{
+  "records": [
+    {
+      "attributes": {
+        "type": "Community_Unit__c",
+        "referenceId": "Community_Unit__cRef1"
+      },
+      "Name": "Unit 214 - Deluxe 1BR",
+      "Senior_Community__c": "@Senior_Community__cRef1",
+      "Care_Level__c": "Assisted Living",
+      "Unit_Status__c": "Vacant Ready",
+      "Base_Monthly_Rate__c": 5450.0,
+      "Community_Fee__c": 2500.0
+    },
+    {
+      "attributes": {
+        "type": "Community_Unit__c",
+        "referenceId": "Community_Unit__cRef2"
+      },
+      "Name": "Unit 108 - Memory Care Suite",
+      "Senior_Community__c": "@Senior_Community__cRef1",
+      "Care_Level__c": "Memory Care",
+      "Unit_Status__c": "Reserved / Waitlist",
+      "Base_Monthly_Rate__c": 6800.0,
+      "Community_Fee__c": 3000.0
+    }
+  ]
+}

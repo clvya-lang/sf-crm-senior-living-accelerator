@@ -1,0 +1,24 @@
+{
+  "records": [
+    {
+      "attributes": {
+        "type": "Referral_Source__c",
+        "referenceId": "Referral_Source__cRef1"
+      },
+      "Name": "A Place for Mom - Mid-Atlantic",
+      "Source_Type__c": "Paid Referral - A Place for Mom",
+      "Shared_Across_Communities__c": true,
+      "Active_Source__c": true
+    },
+    {
+      "attributes": {
+        "type": "Referral_Source__c",
+        "referenceId": "Referral_Source__cRef2"
+      },
+      "Name": "Potomac Valley Subacute Rehab (CarePort)",
+      "Source_Type__c": "eReferral - CarePort",
+      "Shared_Across_Communities__c": true,
+      "Active_Source__c": true
+    }
+  ]
+}

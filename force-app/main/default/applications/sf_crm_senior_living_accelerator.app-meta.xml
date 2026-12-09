@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomApplication xmlns="http://soap.sforce.com/2006/04/metadata"><brand><headerColor>#0D4F4F</headerColor><shouldOverrideOrgTheme>false</shouldOverrideOrgTheme></brand><formFactors>Large</formFactors><label>Senior Living CRM Accelerator</label><navType>Standard</navType>
+    <tabs>Senior_Community__c</tabs>
+    <tabs>Community_Unit__c</tabs>
+    <tabs>Referral_Source__c</tabs>
+    <tabs>Prospect_Inquiry__c</tabs>
+    <tabs>Resident_Assessment__c</tabs>
+    <tabs>Community_Event__c</tabs>
+<uiType>Lightning</uiType></CustomApplication>

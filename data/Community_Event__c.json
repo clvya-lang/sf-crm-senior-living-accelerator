@@ -1,0 +1,16 @@
+{
+  "records": [
+    {
+      "attributes": {
+        "type": "Community_Event__c",
+        "referenceId": "Community_Event__cRef1"
+      },
+      "Name": "Winter Memory Care Family Seminar",
+      "Senior_Community__c": "@Senior_Community__cRef1",
+      "Event_Type__c": "Memory Care Seminar",
+      "Event_Date__c": "2026-12-18",
+      "Total_RSVPs__c": 24,
+      "Tours_Generated__c": 9
+    }
+  ]
+}

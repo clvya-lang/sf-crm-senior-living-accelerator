@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>External_EMR_ID__c</fullName>
+    <label>External EMR ID</label>
+    <type>Text</type>
+    <length>60</length>
+</CustomField>

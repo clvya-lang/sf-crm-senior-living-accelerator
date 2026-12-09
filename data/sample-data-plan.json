@@ -1,0 +1,50 @@
+[
+  {
+    "sobject": "Senior_Community__c",
+    "saveRefs": true,
+    "resolveRefs": true,
+    "files": [
+      "Senior_Community__c.json"
+    ]
+  },
+  {
+    "sobject": "Community_Unit__c",
+    "saveRefs": true,
+    "resolveRefs": true,
+    "files": [
+      "Community_Unit__c.json"
+    ]
+  },
+  {
+    "sobject": "Referral_Source__c",
+    "saveRefs": true,
+    "resolveRefs": true,
+    "files": [
+      "Referral_Source__c.json"
+    ]
+  },
+  {
+    "sobject": "Prospect_Inquiry__c",
+    "saveRefs": true,
+    "resolveRefs": true,
+    "files": [
+      "Prospect_Inquiry__c.json"
+    ]
+  },
+  {
+    "sobject": "Resident_Assessment__c",
+    "saveRefs": true,
+    "resolveRefs": true,
+    "files": [
+      "Resident_Assessment__c.json"
+    ]
+  },
+  {
+    "sobject": "Community_Event__c",
+    "saveRefs": true,
+    "resolveRefs": true,
+    "files": [
+      "Community_Event__c.json"
+    ]
+  }
+]
